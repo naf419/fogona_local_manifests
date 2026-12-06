@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+<!--  
+  <project path="device/motorola/guamna" name="LineageOS/android_device_motorola_guamna" />
+  <project path="device/motorola/sm6225-common" name="LineageOS/android_device_motorola_sm6225-common" />
+  <project path="vendor/motorola/guamna" name="TheMuppets/proprietary_vendor_motorola_guamna" />
+  <project path="vendor/motorola/sm6225-common" name="TheMuppets/proprietary_vendor_motorola_sm6225-common" />
+-->
+
+</manifest>
