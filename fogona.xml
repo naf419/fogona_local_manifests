@@ -5,6 +5,8 @@
 
   <project path="device/motorola/fogona" remote="naf" name="android_device_motorola_fogona" revision="lineage-24.0" />
   <project path="vendor/motorola/fogona" remote="naf" name="proprietary_vendor_motorola_fogona" revision="lineage-24.0" />
+  <project path="device/motorola/sm6225-4.19-common" remote="naf" name="android_device_sm6225-4.19-common" revision="lineage-24.0" />
+  <project path="device/motorola/sm8250-5.15-common" remote="naf" name="android_device_sm8250-5.15-common" revision="lineage-24.0" />
 
   <project path="kernel/motorola/sm8550" remote="naf" name="android_kernel_motorola_sm8550" revision="lineage-24.0" />
   <project path="kernel/motorola/sm8550-modules" remote="naf" name="android_kernel_motorola_sm8550-modules" revision="lineage-24.0" />
@@ -18,7 +20,7 @@
     <linkfile src="os_pickup_sepolicy_vndr.mk" dest="device/qcom/sepolicy_vndr/SEPolicy.mk" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/msm8953/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sdm660/Android.bp" />
-    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm6225-5.15/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8250-5.15/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8150/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8250/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8350/Android.bp" />
@@ -30,15 +32,15 @@
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8850/Android.bp" />
   </project>
 
-  <!-- sm6225-5.15 display HAL from qcom-caf tag for fogona --> 
-  <project path="hardware/qcom-caf/sm6225-5.15/display" remote="naf" name="android_hardware_qcom_display" revision="sm6225-5.15" />
-  <!-- sm6225-5.15 media HAL from sm8350   TODO: this ceased to exist in 22.1? -->
-  <project path="hardware/qcom-caf/sm6225-5.15/media" name="LineageOS/android_hardware_qcom_media" revision="lineage-22.1-caf-sm8350" />
-  <!-- sm6225-5.15 audio HAL from sm8450 -->
-  <project path="hardware/qcom-caf/sm6225-5.15/audio/agm" name="LineageOS/android_vendor_qcom_opensource_agm" groups="qcom,waipio-vendor" revision="lineage-24.0-caf-sm8450" />
-  <project path="hardware/qcom-caf/sm6225-5.15/audio/pal" name="LineageOS/android_vendor_qcom_opensource_arpal-lx" groups="qcom,waipio-vendor" revision="lineage-24.0-caf-sm8450" />
-  <project path="hardware/qcom-caf/sm6225-5.15/audio/primary-hal" name="LineageOS/android_hardware_qcom_audio-ar" groups="qcom,waipio-vendor" revision="lineage-24.0-caf-sm8450" />
-  <project path="hardware/qcom-caf/sm6225-5.15/audio/graphservices" name="LineageOS/android_vendor_qcom_opensource_audioreach-graphservices" groups="qcom" revision="lineage-24.0-caf-sm8450" />
+  <!-- sm8250-5.15 display HAL from qcom-caf tag for fogona --> 
+  <project path="hardware/qcom-caf/sm8250-5.15/display" remote="naf" name="android_hardware_qcom_display" revision="lineage-24.0-caf-sm8250-5.15" />
+  <!-- sm8250-5.15 media HAL from sm8350   TODO: this ceased to exist in 22.1? -->
+  <project path="hardware/qcom-caf/sm8250-5.15/media" name="LineageOS/android_hardware_qcom_media" revision="lineage-22.1-caf-sm8350" />
+  <!-- sm8250-5.15 audio HAL from sm8450 -->
+  <project path="hardware/qcom-caf/sm8250-5.15/audio/agm" name="LineageOS/android_vendor_qcom_opensource_agm" groups="qcom,waipio-vendor" revision="lineage-24.0-caf-sm8450" />
+  <project path="hardware/qcom-caf/sm8250-5.15/audio/pal" name="LineageOS/android_vendor_qcom_opensource_arpal-lx" groups="qcom,waipio-vendor" revision="lineage-24.0-caf-sm8450" />
+  <project path="hardware/qcom-caf/sm8250-5.15/audio/primary-hal" name="LineageOS/android_hardware_qcom_audio-ar" groups="qcom,waipio-vendor" revision="lineage-24.0-caf-sm8450" />
+  <project path="hardware/qcom-caf/sm8250-5.15/audio/graphservices" name="LineageOS/android_vendor_qcom_opensource_audioreach-graphservices" groups="qcom" revision="lineage-24.0-caf-sm8450" />
 
   <!-- needed for MotoActions. TODO: should be in lineage.dependencies instead? -->
   <project path="hardware/motorola" remote="github" name="LineageOS/android_hardware_motorola" revision="lineage-24.0" />
